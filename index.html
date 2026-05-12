@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midnight Brew &mdash; Coffee After Dark</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-mark">&#9728;</span>
+                <span class="logo-text">Midnight Brew</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">Open from dusk till dawn</span>
+                <h1>Brewed in the<br><span class="accent">stillness of night.</span></h1>
+                <p class="hero-subtitle">
+                    Hand-crafted coffee, late-night conversations, and the quiet hum of the city.
+                    Pull up a chair &mdash; we saved one for you.
+                </p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#about" class="btn btn-ghost">Our Story</a>
+                </div>
+            </div>
+            <div class="hero-decor" aria-hidden="true">
+                <div class="moon"></div>
+                <div class="steam steam-1"></div>
+                <div class="steam steam-2"></div>
+                <div class="steam steam-3"></div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu">
+            <div class="section-header">
+                <span class="eyebrow">The Menu</span>
+                <h2>A short list, done right.</h2>
+                <p>Three classics, each pulled with care from single-origin beans roasted this week.</p>
+            </div>
+
+            <div class="menu-grid">
+                <article class="menu-card">
+                    <div class="menu-card-top">
+                        <h3>Espresso</h3>
+                        <span class="price">$3.50</span>
+                    </div>
+                    <p class="menu-desc">
+                        A double shot of dark chocolate and toasted hazelnut. Pulled short, served in glass.
+                    </p>
+                    <span class="menu-tag">Bold &middot; 1.5 oz</span>
+                </article>
+
+                <article class="menu-card featured">
+                    <div class="ribbon">Signature</div>
+                    <div class="menu-card-top">
+                        <h3>Americano</h3>
+                        <span class="price">$4.25</span>
+                    </div>
+                    <p class="menu-desc">
+                        Two shots stretched with hot water. Clean, smooth, and steady &mdash; the way a good night should be.
+                    </p>
+                    <span class="menu-tag">Smooth &middot; 10 oz</span>
+                </article>
+
+                <article class="menu-card">
+                    <div class="menu-card-top">
+                        <h3>Caramel Macchiato</h3>
+                        <span class="price">$5.50</span>
+                    </div>
+                    <p class="menu-desc">
+                        Steamed milk, vanilla, espresso, and a slow ribbon of house-made caramel on top.
+                    </p>
+                    <span class="menu-tag">Sweet &middot; 12 oz</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="eyebrow">Our Story</span>
+                    <h2>Late nights, better coffee.</h2>
+                    <p>
+                        Midnight Brew was born for the writers, the wanderers, and the after-hours dreamers.
+                        We open when most cafes close, and we stay until the first light slips through the windows.
+                    </p>
+                    <ul class="about-list">
+                        <li>Single-origin beans, roasted weekly</li>
+                        <li>Locally baked pastries</li>
+                        <li>Free Wi-Fi &amp; quiet corners</li>
+                    </ul>
+                </div>
+                <div class="about-card">
+                    <p class="quote">&ldquo;The best coffee I've had after midnight &mdash; or any other time.&rdquo;</p>
+                    <p class="quote-attr">&mdash; Local Review</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <div class="footer-grid">
+            <div>
+                <a href="#" class="logo">
+                    <span class="logo-mark">&#9728;</span>
+                    <span class="logo-text">Midnight Brew</span>
+                </a>
+                <p class="footer-tagline">Coffee after dark, since 2019.</p>
+            </div>
+            <div>
+                <h4>Visit</h4>
+                <p>42 Lantern Lane<br>Downtown, Open 6pm &ndash; 4am</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>hello@midnightbrew.cafe<br>(555) 010&ndash;0420</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Midnight Brew. All rights reserved.</span>
+            <span class="footer-links">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
